@@ -86,3 +86,29 @@ Currently in development.
 - PostgreSQL integration
 - Database operations
 - Git and GitHub
+
+
+## Features
+
+- Add new student records
+- View all student records
+- Search students by ID
+- Update student information
+- Delete student records
+- Calculate average marks
+- Validate user input
+- Store records in PostgreSQL
+
+## Database
+
+The application uses PostgreSQL to store student records.
+
+The `students` table contains:
+
+| Column | Type | Purpose |
+|---|---|---|
+| student_id | INTEGER | Primary key |
+| name | VARCHAR(100) | Student name |
+| age | INTEGER | Student age |
+| course | VARCHAR(100) | Course name |
+| marks | NUMERIC(5,2) | Student marks |
